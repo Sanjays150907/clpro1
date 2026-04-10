@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>TRACK FITNESS</h2>
+        <div class="profile">
+            <img src="https://i.pravatar.cc/100" alt="user">
+            <h3>Richard Jones</h3>
+            <p>Male, 28 years</p>
+        </div>
+<ul>
+    <li onclick="showSection('home')" class="active">🏠 Home</li>
+    <li onclick="showSection('goals')">🎯 My Goals</li>
+    <li onclick="showSection('schedule')">📅 Schedule</li>
+    <li onclick="showSection('achievements')">🏆 Achievements</li>
+    <li onclick="showSection('statistics')">📊 Statistics</li>
+</ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <h2>Build Muscles</h2>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card blue">
+                <h3>Exercises</h3>
+                <p>10 Exercises</p>
+                <h2>5/10</h2>
+            </div>
+
+            <div class="card red">
+                <h3>Meals</h3>
+                <p>6 Meals</p>
+                <h2>4/6</h2>
+            </div>
+
+            <div class="card green">
+                <h3>Sleep</h3>
+                <p>8 Hours</p>
+                <h2>6/8</h2>
+            </div>
+        </div>
+
+        <!-- Chart -->
+        <div class="chart-container">
+            <canvas id="chart"></canvas>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
